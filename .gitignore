@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except CW1 and CW2 folders
+!CW1/
+!CW2/
+!README.md
+
+# And except .gitignore itself
+!.gitignore
